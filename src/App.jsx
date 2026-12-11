@@ -71,16 +71,10 @@ export default function App() {
             </p>
 
             <p className="text-sm text-gray-600 leading-relaxed">
-              Your letter will be reviewed.
-              If approved, it will get published anonymously
+              If approved, your letter will get published anonymously
               on the Instagram page.
             </p>
           </div>
-
-          <p className="text-sm text-gray-400 mb-6">
-            Not every submission is guaranteed to be published.
-          </p>
-
           <button
             onClick={() => setSubmitted(false)}
             className="w-full rounded-xl bg-pink-500 py-3 text-white font-medium hover:bg-pink-600 transition"
@@ -107,16 +101,12 @@ export default function App() {
 
         <div className="bg-pink-50 border border-pink-100 rounded-xl p-4 mb-6">
           <h2 className="font-semibold text-pink-800 mb-2">
-            Before you post, a few rules!
+            Just keep these points in mind while writing your letter!
           </h2>
 
           <ul className="text-sm text-gray-700 space-y-2 list-disc pl-5">
-            <li>Keep it respectful. No hate speech, bullying or harassment.</li>
-            <li>Do not share anyone's private information.</li>
-            <li>No threatening, inappropriate or offensive content.</li>
-            <li>Do not use this platform to embarrass or target anyone.</li>
-            <li>Submissions will be reviewed before publication.</li>
-            <li>Not every submission is guaranteed to be published.</li>
+            <li>No hate speech, bullying or harassment.</li>
+            <li>No threatening or offensive content.</li>
           </ul>
         </div>
 
@@ -124,8 +114,7 @@ export default function App() {
           <p className="text-sm text-purple-900">
             <strong>📢 Where will your letter go?</strong>
             <br />
-            Approved letters may be posted anonymously on our Instagram page.
-            Your name and identity will not be displayed.
+            Your letters will be posted anonymously on the Instagram page @usql_oveletters.
           </p>
         </div>
 
@@ -159,7 +148,7 @@ export default function App() {
 
             <span className="text-sm text-gray-600">
               I agree to the rules and understand that my submission
-              may be published anonymously on the Instagram page.
+              will published anonymously on the Instagram page.
             </span>
           </label>
 
