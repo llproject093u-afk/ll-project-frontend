@@ -101,13 +101,9 @@ export default function App() {
       <div className="w-full max-w-xl bg-white rounded-2xl shadow-sm p-8">
 
         <h1 className="text-3xl font-serif text-center text-gray-800 mb-2">
-          A Letter for Someone ❤️
+          Type Your Letter Here ❤️
         </h1>
 
-        <p className="text-center text-gray-500 mb-8">
-          Some feelings are easier to express anonymously.
-          Got something on your heart? Let it out.
-        </p>
 
         <div className="bg-pink-50 border border-pink-100 rounded-xl p-4 mb-6">
           <h2 className="font-semibold text-pink-800 mb-2">
