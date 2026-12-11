@@ -16,7 +16,7 @@ export default function App() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/letters",
+        "https://random.llette.website/api/letters",
         {
           method: "POST",
           headers: {
