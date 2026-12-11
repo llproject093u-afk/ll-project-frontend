@@ -71,9 +71,9 @@ export default function App() {
             </p>
 
             <p className="text-sm text-gray-600 leading-relaxed">
-              Your letter will be reviewed by our team.
-              If approved, it may be published anonymously
-              on our Instagram page.
+              Your letter will be reviewed.
+              If approved, it will get published anonymously
+              on the Instagram page.
             </p>
           </div>
 
