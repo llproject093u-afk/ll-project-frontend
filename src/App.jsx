@@ -165,6 +165,10 @@ export default function App() {
           Made with love ❤️ for the USQ students.
           <br />
           An independent, unofficial student project.
+        </p><p className="text-center text-xs text-gray-400 mt-6">
+          Made with love ❤️ for the USQ students.
+          <br />
+          Not affiliated with USQ
         </p>
       </div>
     </main>
