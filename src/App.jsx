@@ -82,8 +82,9 @@ export default function App() {
             Submit another letter ❤️
           </button>
 
-          <p className="text-xs text-gray-400 mt-6">
-            Made with love ❤️ for the USQ students.
+          <p className="text-center text-xs text-gray-400 mt-6">
+            <br />
+            An independent, unofficial student project. Not affliated with University of Southern Quensland
           </p>
         </div>
       </main>
@@ -162,13 +163,8 @@ export default function App() {
         </form>
 
         <p className="text-center text-xs text-gray-400 mt-6">
-          Made with love ❤️ for the USQ students.
           <br />
-          An independent, unofficial student project.
-        </p><p className="text-center text-xs text-gray-400 mt-6">
-          Made with love ❤️ for the USQ students.
-          <br />
-          Not affiliated with USQ
+          An independent, unofficial student project. Not affliated with University of Southern Quensland
         </p>
       </div>
     </main>
